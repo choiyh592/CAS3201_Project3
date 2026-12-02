@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Run-time output (logs, PID file, detached-run output)
+logs/
+nohup.out
+*.pid
+
+# Scratch results from `run.py --quick`
+results/quick.jsonl
+
+# Secrets and model weights must never be committed
+.env
+*.token
+*.safetensors
+*.bin
+*.gguf
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
